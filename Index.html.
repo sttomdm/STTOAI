@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>STTOAI - Sua Inteligência Artificial</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #080b16;
+  color: white;
+  text-align: center;
+}
+header {
+  padding: 30px;
+  color: #00e5ff;
+  font-size: 28px;
+}
+main {
+  padding: 20px;
+}
+textarea {
+  width: 90%;
+  height: 120px;
+  background: #151b30;
+  color: white;
+  border: 1px solid #00e5ff;
+  border-radius: 12px;
+  padding: 12px;
+}
+button {
+  background: #00e5ff;
+  color: #080b16;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  margin: 15px;
+}
+#resposta {
+  background: #151b30;
+  padding: 20px;
+  border-radius: 12px;
+  margin-top: 20px;
+}
+</style>
+</head>
+<body>
+<header>STTOAI</header>
+<main>
+<h2>Sua Inteligência Artificial</h2>
+<p>Bem-vindo à STTOAI. Seu assistente inteligente.</p>
+<textarea id="pergunta" placeholder="Digite sua pergunta..."></textarea>
+<br>
+<button onclick="responder()">Enviar</button>
+<div id="resposta">Sua resposta aparecerá aqui.</div>
+</main>
+<script>
+function responder() {
+  let pergunta = document.getElementById("pergunta").value;
+  document.getElementById("resposta").innerText =
+  "Você perguntou: " + pergunta +
+  ". A STTOAI está sendo desenvolvida para responder suas perguntas!";
+}
+</script>
+</body>
+</html>
